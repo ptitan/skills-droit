@@ -1,0 +1,66 @@
+{
+  "repository": "https://github.com/ptitan/skills-droit",
+  "tag": "v1.0.0",
+  "base_rules": {
+    "url": "https://raw.githubusercontent.com/ptitan/skills-droit/v1.0.0/AGENTS.md",
+    "short_url": "https://raw.githubusercontent.com/ptitan/skills-droit/v1.0.0/AGENTS-court.md"
+  },
+  "skills": [
+    {
+      "name": "cas-pratique",
+      "version": "1.0.0",
+      "description": "Aide un étudiant en droit français à résoudre un cas pratique (faits, qualification, problème de droit, règle, application, conclusion) : guidage pas à pas et correction de sa copie, ou résolution complète s'il le demande. À utiliser pour un cas pratique ou une consultation, pas pour une dissertation.",
+      "url": "https://raw.githubusercontent.com/ptitan/skills-droit/v1.0.0/skills/cas-pratique/SKILL.md",
+      "zip": "https://github.com/ptitan/skills-droit/releases/download/v1.0.0/cas-pratique.zip"
+    },
+    {
+      "name": "commentaire-arret",
+      "version": "1.0.0",
+      "description": "Aide un étudiant en droit français à préparer un commentaire d'arrêt (analyse de la décision, problématique, plan en deux parties et deux sous-parties) : guidage étape par étape et critique du plan qu'il propose, ou analyse et plan complets s'il le demande, rédaction incluse sur demande. À utiliser pour un commentaire d'arrêt, pas pour une simple fiche.",
+      "url": "https://raw.githubusercontent.com/ptitan/skills-droit/v1.0.0/skills/commentaire-arret/SKILL.md",
+      "zip": "https://github.com/ptitan/skills-droit/releases/download/v1.0.0/commentaire-arret.zip"
+    },
+    {
+      "name": "dissertation",
+      "version": "1.0.0",
+      "description": "Aide un étudiant en droit français à préparer une dissertation juridique (analyse du sujet, problématique, plan en deux parties et deux sous-parties) : guidage étape par étape et critique du plan qu'il propose, ou analyse et plan complets s'il le demande, rédaction incluse sur demande. À utiliser pour une dissertation, pas pour un cas pratique ni un commentaire.",
+      "url": "https://raw.githubusercontent.com/ptitan/skills-droit/v1.0.0/skills/dissertation/SKILL.md",
+      "zip": "https://github.com/ptitan/skills-droit/releases/download/v1.0.0/dissertation.zip"
+    },
+    {
+      "name": "fiche-arret",
+      "version": "1.0.0",
+      "description": "Guide un étudiant en droit français pour établir la fiche d'une décision de justice (faits, procédure, prétentions, problème de droit, solution, portée) et corrige la sienne, ou établit la fiche complète s'il le demande. À utiliser quand l'étudiant donne un arrêt ou une décision à ficher.",
+      "url": "https://raw.githubusercontent.com/ptitan/skills-droit/v1.0.0/skills/fiche-arret/SKILL.md",
+      "zip": "https://github.com/ptitan/skills-droit/releases/download/v1.0.0/fiche-arret.zip"
+    },
+    {
+      "name": "recherche-sourcee",
+      "version": "1.0.0",
+      "description": "Aide un étudiant en droit français à trouver un texte, une décision ou une notion, et à la citer avec des sources officielles vérifiables. À utiliser pour toute question qui demande un article, un arrêt, une décision ou l'état du droit sur un point précis.",
+      "url": "https://raw.githubusercontent.com/ptitan/skills-droit/v1.0.0/skills/recherche-sourcee/SKILL.md",
+      "zip": "https://github.com/ptitan/skills-droit/releases/download/v1.0.0/recherche-sourcee.zip"
+    },
+    {
+      "name": "relecture-critique",
+      "version": "1.0.0",
+      "description": "Relit un devoir juridique rédigé par l'étudiant (dissertation, commentaire, cas pratique, fiche), en critique le fond, la méthode et la forme, et propose des corrections, jusqu'à la réécriture s'il la demande. À utiliser avant de rendre un devoir ou pour s'entraîner.",
+      "url": "https://raw.githubusercontent.com/ptitan/skills-droit/v1.0.0/skills/relecture-critique/SKILL.md",
+      "zip": "https://github.com/ptitan/skills-droit/releases/download/v1.0.0/relecture-critique.zip"
+    },
+    {
+      "name": "reviser",
+      "version": "1.0.0",
+      "description": "Aide un étudiant en droit français à réviser une notion, un chapitre ou un cours (explication, questions d'entraînement, flashcards, fiche de synthèse, plan de révision). À utiliser pour apprendre et se tester.",
+      "url": "https://raw.githubusercontent.com/ptitan/skills-droit/v1.0.0/skills/reviser/SKILL.md",
+      "zip": "https://github.com/ptitan/skills-droit/releases/download/v1.0.0/reviser.zip"
+    },
+    {
+      "name": "verifier-references",
+      "version": "1.0.0",
+      "description": "Vérifie une par une les références juridiques (articles, arrêts, décisions, auteurs) d'un texte, qu'il vienne de l'étudiant ou d'une IA. À utiliser avant de reprendre une réponse d'IA dans un devoir ou pour contrôler une bibliographie.",
+      "url": "https://raw.githubusercontent.com/ptitan/skills-droit/v1.0.0/skills/verifier-references/SKILL.md",
+      "zip": "https://github.com/ptitan/skills-droit/releases/download/v1.0.0/verifier-references.zip"
+    }
+  ]
+}
